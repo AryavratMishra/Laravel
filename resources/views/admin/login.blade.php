@@ -1,0 +1,1 @@
+<h1> To access view inside sub folder from controller </h1>

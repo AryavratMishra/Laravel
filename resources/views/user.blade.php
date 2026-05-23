@@ -1,0 +1,1 @@
+<h1> user VIEW page from controller </h1>
